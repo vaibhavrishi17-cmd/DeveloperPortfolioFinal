@@ -1,4 +1,4 @@
-# Ashish vats  — Developer Portfolio
+# Vaibhav Sharma  — Developer Portfolio
 
 > B.Tech CSE (AI/ML) | K.R. Mangalam University, Gurugram | Batch 2026-30
 
@@ -24,7 +24,7 @@ I enjoy learning new technologies and applying my knowledge to solve problems.
 
 | Repository | Description | Tech Stack | Status |
 |------------|-------------|------------|--------|
-| [cse103-lab-LAB3](https://github.com/ralcoralson/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
+| [cse103-lab-LAB3](https://github.com/vaibhavrishi17-cmd/Cse103-lab-Lab3.git) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
 | [developer-portfolio](https://github.com/ralcoralson/developerportfoliofinal) | Personal developer portfolio and assignment work | HTML, Markdown, Bash | Active |
 
 ---
