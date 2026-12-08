@@ -25,7 +25,7 @@ I enjoy learning new technologies and applying my knowledge to solve problems.
 | Repository | Description | Tech Stack | Status |
 |------------|-------------|------------|--------|
 | [cse103-lab-LAB3](https://github.com/vaibhavrishi17-cmd/Cse103-lab-Lab3.git) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/ralcoralson/developerportfoliofinal) | Personal developer portfolio and assignment work | HTML, Markdown, Bash | Active |
+| [developer-portfolio](https://github.com/vaibhavrishi17-cmd/DeveloperPortfolioFinal.git) | Personal developer portfolio and assignment work | HTML, Markdown, Bash | Active |
 
 ---
 
@@ -52,7 +52,7 @@ See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
 
 ## Professional Profiles
 
-- **GitHub:** https://github.com/ralcoralson
-- **LinkedIn:** www.linkedin.com/in/ashish-vats-b1ab3224b
-  - **web** https://ralcoralson.github.io/DeveloperPortfolioFinal/
+- **GitHub:** https://github.com/vaibhavrishi17-cmd
+- **LinkedIn:** www.linkedin.com/in/vaibhav-sharma-9aabbb42b
+  - **web** https://github.com/vaibhavrishi17-cmd/DeveloperPortfolioFinal.git
 ---
